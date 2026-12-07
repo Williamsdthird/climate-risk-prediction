@@ -11,4 +11,4 @@ This project classifies death records as climate-sensitive or not, using age, se
 | Ajayi Temitope | [@temitopeajayi539-dotcom](https://github.com/temitopeajayi539-dotcom) | Training the 4 models (Step 07) |
 | Odia Splendid | [@Splendid-pro](https://github.com/Splendid-pro) |  Comparing/evaluating the 4 models (Step 08) |
 | Ojo Ifeoluwa | [@Shopwithife](https://github.com/Shopwithife) | Best model + threshold optimization (step 09 |
-| Cliffordstanley085 | [@3ricker]((https://github.com/3ricker)) | Final model + one test report (Step 10) |
+| Cliffordstanley085 | [@3ricker]((https://github.com/3ricker) | Final model + one test report (Step 10) |
