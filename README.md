@@ -6,9 +6,8 @@ This project classifies death records as climate-sensitive or not, using age, se
 
 | Contributors | GitHub | What they contributed |
 |---|---|---|
-| Edidiong Williams | [@Williamsdthird](https://github.com/Williamsdthird) | Project lead; STEPS_01_02_03_05_06, README |
+| Edidiong Williams | [@Williamsdthird](https://github.com/Williamsdthird) | Project lead; STEPS_01_02_03_05_06_09, README |
 | Adeola Bukoye | [@Bukoyeadex](http://github.com/Bukoyeadex) | Feature engineering (Step 04) |
 | Ajayi Temitope | [@temitopeajayi539-dotcom](https://github.com/temitopeajayi539-dotcom) | Training the 4 models (Step 07) |
 | Odia Splendid | [@Splendid-pro](https://github.com/Splendid-pro) |  Comparing/evaluating the 4 models (Step 08) |
-| Ojo Ifeoluwa | [@Shopwithife](https://github.com/Shopwithife) | Best model + threshold optimization (step 09 |
 | Cliffordstanley085 | [@3ricker](https://github.com/3ricker) | Final model + one test report (Step 10) |
